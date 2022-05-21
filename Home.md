@@ -8,5 +8,5 @@ Welcome to the ToyProject_1 wiki!
 - 개발 방식
 :satisfied:
 
-## 참고 URL
-'-' Markdown에 넣는 이모지 : https://www.webfx.com/tools/emoji-cheat-sheet/
+### 참고 URL
+- Markdown에 넣는 이모지 : https://www.webfx.com/tools/emoji-cheat-sheet/
