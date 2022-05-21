@@ -9,4 +9,4 @@ Welcome to the ToyProject_1 wiki!
 :satisfied:
 
 ### 참고 URL
-- Markdown에 넣는 이모지 : https://www.webfx.com/tools/emoji-cheat-sheet/
+`- Markdown에 넣는 이모지 : https://www.webfx.com/tools/emoji-cheat-sheet/
