@@ -26,6 +26,7 @@
   + Django 4.0.5
   + mysqlclient 2.1.0
   + konlpy 0.6.0
+  + django-cors-headers 3.12.0
 <br><br/>
 + 서버 스펙
 - 개발 방식
