@@ -13,12 +13,20 @@
                git config --global user.email "본인 이메일 주소"
 
                git config --list
-  + test
+  + 참고로 VS Code에서도 Git Bash 환경 변수 수정 가능 : VS Code에서 'F1' 누르고 'tersele' 입력
+
+     'Terminan:select default profile' 선택 -> Git Bash
+
+     "Ctrl + Shift + ' "을 누르면 bash 프롬프트가 나옴
 <br><br/>
 + 서버 스펙
 - 개발 방식
 <br><br/>
 ### 참고 URL
 '- Markdown에 넣는 이모지 : https://www.webfx.com/tools/emoji-cheat-sheet/
+
 '- DJango 초기 설치 : https://velog.io/@cmin95/Django-C.R.U.D-1-1
+
 '- conda 설치 https://m.blog.naver.com/jonghong0316/221683053696
+
+'- VS Code에서 Git bash 👍  https://integer-ji.tistory.com/81
