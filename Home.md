@@ -6,6 +6,7 @@
   + 개발 언어 : Python 3.10.X 
   + 개발 web 프레임워크 : DJango 4.0.X
   + IDE : PyCharm 2022.1(community version), VS Code(무료임)
+  + python 환경변수 설정 : url 참고
   + Git 설치 : Git Bash에서
 
                git config --global user.name "본인이름"
@@ -30,3 +31,5 @@
 '- conda 설치 : https://m.blog.naver.com/jonghong0316/221683053696
 
 '- VS Code에서 Git bash 설정 : https://integer-ji.tistory.com/81
+
+'- python 환경 설정 : https://wxmin.tistory.com/121
