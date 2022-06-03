@@ -15,6 +15,9 @@
 
                git config --list
   + 참고로 VS Code에서도 Git Bash 환경 변수 수정 가능 : VS Code에서 'F1' 누르고 'tersele' 입력
++ PIP list 
+ + Django 4.0.5
+ + mysqlclient 2.1.0 
 
      'Terminan:select default profile' 선택 -> Git Bash
 
