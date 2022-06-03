@@ -27,6 +27,6 @@
 
 '- DJango 초기 설치 : https://velog.io/@cmin95/Django-C.R.U.D-1-1
 
-'- conda 설치 https://m.blog.naver.com/jonghong0316/221683053696
+'- conda 설치 : https://m.blog.naver.com/jonghong0316/221683053696
 
-'- VS Code에서 Git bash 👍  https://integer-ji.tistory.com/81
+'- VS Code에서 Git bash 설정 : https://integer-ji.tistory.com/81
