@@ -20,5 +20,5 @@
 <br><br/>
 ### 참고 URL
 '- Markdown에 넣는 이모지 : https://www.webfx.com/tools/emoji-cheat-sheet/
-### 참고 URL
+'- DJango 초기 설치 : https://velog.io/@cmin95/Django-C.R.U.D-1-1
 '- conda 설치 https://m.blog.naver.com/jonghong0316/221683053696
